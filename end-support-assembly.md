@@ -14,4 +14,4 @@ alt="assembly video" width="1280" height="720" border="0" /></a>
 
 ![exploded diagram with parts list](https://github.com/mhgreen/openbuilds-parts/blob/master/example%20assemblies/end%20support%20assembly/exploded%20with%20parts%20list.png)
 
-
+https://github.com/mhgreen/openbuilds-parts/blob/master/example%20assemblies/end%20support%20assembly/end-support-assembly-parts.csv
