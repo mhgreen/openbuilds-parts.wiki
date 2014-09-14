@@ -18,4 +18,4 @@ Opening the image below in a new tab makes it easier to read the text. The sourc
 
 ![exploded with parts](https://github.com/mhgreen/openbuilds-parts/blob/master/example%20assemblies/end%20support%20assembly/exploded%20with%20parts%20list.png)
 
-Parts list is here: https://github.com/mhgreen/openbuilds-parts/blob/master/example%20assemblies/end%20support%20assembly/end-support-assembly-parts.csv.
+Parts list is here: [end support assembly parts list](https://github.com/mhgreen/openbuilds-parts/blob/master/example%20assemblies/end%20support%20assembly/end-support-assembly-parts.csv).
