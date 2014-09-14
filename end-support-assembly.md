@@ -8,7 +8,7 @@ This is not strictly a step by step assembly video, but it does give a reasonabl
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=5LjbT2eNnzg
 " target="_blank"><img src="http://img.youtube.com/vi/5LjbT2eNnzg/0.jpg" 
-alt="assembly video" width="1280" height="720" border="0" /></a>
+alt="assembly video" width="480" height="360" border="0" /></a>
 
 [![end support assembly](http://img.youtube.com/vi/5LjbT2eNnzg/0.jpg)](http://www.youtube.com/watch?v=5LjbT2eNnzg)
 
