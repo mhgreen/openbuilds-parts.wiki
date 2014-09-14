@@ -6,7 +6,7 @@
 
 This is not strictly a step by step assembly video, but it does give a reasonable idea of how the parts fit together. This was developed in Autodesk Inventor Publisher and the source file, as well as the MP4 video are here: [end support assembly](https://github.com/mhgreen/openbuilds-parts/tree/master/example%20assemblies/end%20support%20assembly)
 
-Click on the picture below to watch this video on YouTube.
+Click on the picture below to watch the assembly video on YouTube.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=5LjbT2eNnzg
 " target="_blank"><img src="http://img.youtube.com/vi/5LjbT2eNnzg/0.jpg" 
