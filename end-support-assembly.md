@@ -14,8 +14,8 @@ alt="assembly video" width="480" height="360" border="0" /></a>
 
 #### exploded diagram
 
-![exploded with parts](https://github.com/mhgreen/openbuilds-parts/blob/master/example%20assemblies/end%20support%20assembly/exploded%20with%20parts%20list.png)
+Opening the image below in a new tab makes it easier to read the text. The source image, along with the Autodesk Inventor Publisher file is [in the source directory.](https://github.com/mhgreen/openbuilds-parts/tree/master/example%20assemblies/end%20support%20assembly)
 
-Open the above image in a new tab so that you can see the small text.
+![exploded with parts](https://github.com/mhgreen/openbuilds-parts/blob/master/example%20assemblies/end%20support%20assembly/exploded%20with%20parts%20list.png)
 
 Parts list is here: https://github.com/mhgreen/openbuilds-parts/blob/master/example%20assemblies/end%20support%20assembly/end-support-assembly-parts.csv.
